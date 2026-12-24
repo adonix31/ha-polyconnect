@@ -1,0 +1,26 @@
+sensor,attribute,unit,before,after,notes
+developer_lifetime_efficiency,state_class,,measurement,measurement,
+developer_lifetime_efficiency,charge_efficiency,percent,,93.49,before was null
+developer_lifetime_efficiency,discharge_efficiency,percent,,89.75,before not recorded
+developer_lifetime_efficiency,charge_ac_kwh,kWh,,1.284,previous accumulation very small; exact baseline unavailable
+developer_lifetime_efficiency,charge_dc_kwh,kWh,,1.2003,previous accumulation very small; exact baseline unavailable
+developer_lifetime_efficiency,discharge_ac_kwh,kWh,,34.5884,before not recorded
+developer_lifetime_efficiency,discharge_dc_kwh,kWh,,38.54,before not recorded
+developer_lifetime_efficiency,unit_of_measurement,,%,%,
+developer_lifetime_efficiency,friendly_name,,Hoymiles 2 Lifetime Efficiency,Hoymiles 2 Lifetime Efficiency,
+mixed_input_efficiency,charge_efficiency,percent,84.85,85.04,
+mixed_input_efficiency,discharge_efficiency,percent,90.99,90.99,
+mixed_input_efficiency,charge_native_wh,Wh,55087,56183,
+mixed_input_efficiency,charge_synthetic_wh,Wh,64926.13,66069.24,
+mixed_input_efficiency,discharge_native_wh,Wh,52568,52611,
+mixed_input_efficiency,discharge_synthetic_wh,Wh,47830.9,47871.15,
+mixed_input_efficiency,matched_charge_intervals,count,1248,1251,
+mixed_input_efficiency,matched_discharge_intervals,count,1307,1308,
+mixed_input_efficiency,skipped_charge_intervals,count,22,24,
+mixed_input_efficiency,skipped_discharge_intervals,count,23,25,
+mixed_input_efficiency,matching_window_minutes,min,30,30,
+mixed_input_efficiency,publication_interval_minutes,min,30,30,
+mixed_input_efficiency,measurement_scope,,Mixed input; not AC-only; diagnostic; excludes arbitrage,Mixed input; not AC-only; diagnostic; excludes arbitrage,
+mixed_input_efficiency,unit_of_measurement,,%,%,
+mixed_input_efficiency,icon,,mdi:chart-bell-curve-cumulative,mdi:chart-bell-curve-cumulative,
+mixed_input_efficiency,friendly_name,,Hoymiles 2 Mixed-input efficiency (experimental),Hoymiles 2 Mixed-input efficiency (experimental),
